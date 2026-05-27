@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoltLine - Autos Electricos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="#inicio">VoltLine</a>
+        <div class="nav-links">
+          <a href="#modelos">Modelos</a>
+          <a href="#tienda">Tienda</a>
+          <a href="#carga">Carga</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#impacto">Impacto</a>
+          <a href="#contacto" class="nav-cta">Agenda un test drive</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Movilidad electrica con estilo</p>
+          <h1>Autos electricos para una ciudad mas limpia y eficiente</h1>
+          <p class="subtitle">
+            Diseno aerodinamico, tecnologia conectada y autonomia para ir mas
+            lejos. Descubre una linea pensada para la vida urbana y la ruta.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#modelos">Ver modelos</a>
+            <a class="ghost-btn" href="#carga">Como cargar</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <span class="stat">+480 km</span>
+              <span class="stat-label">Max. autonomia</span>
+            </div>
+            <div>
+              <span class="stat">25 min</span>
+              <span class="stat-label">Carga rapida 10-80%</span>
+            </div>
+            <div>
+              <span class="stat">0 emisiones</span>
+              <span class="stat-label">Conduccion limpia</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-title">Kit urbano incluido</div>
+          <p>
+            Estacion de carga domestica, control desde app y asistencia 24/7.
+          </p>
+          <div class="card-highlights">
+            <div>
+              <span class="highlight-value">3</span>
+              <span class="highlight-label">Modos de manejo</span>
+            </div>
+            <div>
+              <span class="highlight-value">10</span>
+              <span class="highlight-label">Sensores de seguridad</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="modelos" class="section">
+        <div class="section-header">
+          <h2>Modelos destacados</h2>
+          <p>
+            Tres opciones para cada estilo de vida. Todas con bateria de ultima
+            generacion y conectividad total.
+          </p>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Urban E1</h3>
+            <p>Compacto y agil para el dia a dia.</p>
+            <ul>
+              <li>Autonomia: 380 km</li>
+              <li>Potencia: 150 kW</li>
+              <li>0-100: 7.4 s</li>
+              <li>Precio desde: USD 32.900</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Ruta E4</h3>
+            <p>Equilibrio perfecto para viajes y ciudad.</p>
+            <ul>
+              <li>Autonomia: 450 km</li>
+              <li>Potencia: 190 kW</li>
+              <li>0-100: 6.1 s</li>
+              <li>Precio desde: USD 41.500</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Family E6</h3>
+            <p>Espacio premium y seguridad avanzada.</p>
+            <ul>
+              <li>Autonomia: 520 km</li>
+              <li>Potencia: 230 kW</li>
+              <li>0-100: 5.8 s</li>
+              <li>Precio desde: USD 52.300</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section compare">
+        <div class="section-header">
+          <h2>Comparador rapido</h2>
+          <p>Selecciona un modelo y revisa sus especificaciones clave.</p>
+        </div>
+        <div class="compare-panel">
+          <label for="model-select">Modelo</label>
+          <select id="model-select">
+            <option value="Urban E1">Urban E1</option>
+            <option value="Ruta E4">Ruta E4</option>
+            <option value="Family E6">Family E6</option>
+          </select>
+          <div class="compare-grid">
+            <div>
+              <span class="spec-label">Autonomia</span>
+              <span id="spec-range" class="spec-value">380 km</span>
+            </div>
+            <div>
+              <span class="spec-label">Potencia</span>
+              <span id="spec-power" class="spec-value">150 kW</span>
+            </div>
+            <div>
+              <span class="spec-label">Carga rapida</span>
+              <span id="spec-charge" class="spec-value">25 min</span>
+            </div>
+            <div>
+              <span class="spec-label">Precio</span>
+              <span id="spec-price" class="spec-value">USD 32.900</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tienda" class="section store">
+        <div class="section-header">
+          <h2>Tienda VoltLine</h2>
+          <p>
+            Reserva tu vehiculo en linea y coordina el pago y la entrega por
+            WhatsApp.
+          </p>
+        </div>
+        <div class="grid store-grid">
+          <article class="product-card">
+            <span class="product-badge">Mas vendido</span>
+            <h3>Urban E1</h3>
+            <p>Ideal para ciudad, compacto y agil.</p>
+            <div class="price">USD 32.900</div>
+            <ul>
+              <li>Autonomia: 380 km</li>
+              <li>Modo Eco y Sport</li>
+              <li>Garantia: 5 anos</li>
+            </ul>
+            <button
+              type="button"
+              class="primary-btn buy-btn"
+              data-model="Urban E1"
+              data-price="USD 32.900"
+            >
+              Comprar por WhatsApp
+            </button>
+          </article>
+          <article class="product-card">
+            <span class="product-badge">Recomendado</span>
+            <h3>Ruta E4</h3>
+            <p>Balance perfecto para viajes largos.</p>
+            <div class="price">USD 41.500</div>
+            <ul>
+              <li>Autonomia: 450 km</li>
+              <li>Techo panoramico</li>
+              <li>Garantia: 6 anos</li>
+            </ul>
+            <button
+              type="button"
+              class="primary-btn buy-btn"
+              data-model="Ruta E4"
+              data-price="USD 41.500"
+            >
+              Comprar por WhatsApp
+            </button>
+          </article>
+          <article class="product-card">
+            <span class="product-badge">Premium</span>
+            <h3>Family E6</h3>
+            <p>Espacio y seguridad avanzada.</p>
+            <div class="price">USD 52.300</div>
+            <ul>
+              <li>Autonomia: 520 km</li>
+              <li>Asistente 360</li>
+              <li>Garantia: 7 anos</li>
+            </ul>
+            <button
+              type="button"
+              class="primary-btn buy-btn"
+              data-model="Family E6"
+              data-price="USD 52.300"
+            >
+              Comprar por WhatsApp
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section id="carga" class="section">
+        <div class="section-header">
+          <h2>Carga inteligente</h2>
+          <p>
+            Carga en casa, en ruta o en la ciudad. Integramos todo en un mismo
+            ecosistema para que viajes sin preocupaciones.
+          </p>
+        </div>
+        <div class="grid steps">
+          <div class="step">
+            <h3>1. Instala tu wallbox</h3>
+            <p>
+              Asistencia tecnica y configuracion personalizada segun tu hogar.
+            </p>
+          </div>
+          <div class="step">
+            <h3>2. Planifica desde la app</h3>
+            <p>
+              Reserva estaciones, calcula rutas y optimiza tus horarios de carga.
+            </p>
+          </div>
+          <div class="step">
+            <h3>3. Carga rapida en ruta</h3>
+            <p>
+              Red de puntos de carga en autopistas y centros comerciales.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="beneficios" class="section">
+        <div class="section-header">
+          <h2>Beneficios reales</h2>
+          <p>Menos mantenimiento, mas eficiencia y una experiencia premium.</p>
+        </div>
+        <div class="grid benefits">
+          <div class="benefit">
+            <h3>Ahorro diario</h3>
+            <p>Reduce costos de energia hasta un 70% frente a combustibles.</p>
+          </div>
+          <div class="benefit">
+            <h3>Conduccion silenciosa</h3>
+            <p>Cabina aislada y motores electricos de respuesta instantanea.</p>
+          </div>
+          <div class="benefit">
+            <h3>Actualizaciones remotas</h3>
+            <p>Tu auto mejora con el tiempo mediante software inteligente.</p>
+          </div>
+          <div class="benefit">
+            <h3>Seguridad activa</h3>
+            <p>Asistencias de frenado, mantenimiento de carril y vision 360.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="impacto" class="section impact">
+        <div class="impact-content">
+          <h2>Impacto sostenible</h2>
+          <p>
+            Cada VoltLine reduce la huella de carbono y aporta aire mas limpio en
+            tu ciudad. Nos enfocamos en energia renovable y reciclado de baterias.
+          </p>
+          <div class="impact-stats">
+            <div>
+              <span class="stat">-1.8 t</span>
+              <span class="stat-label">CO2 al ano</span>
+            </div>
+            <div>
+              <span class="stat">95%</span>
+              <span class="stat-label">Materiales reciclables</span>
+            </div>
+            <div>
+              <span class="stat">120+</span>
+              <span class="stat-label">Puntos de carga aliados</span>
+            </div>
+          </div>
+        </div>
+        <div class="impact-card">
+          <h3>Programa de baterias</h3>
+          <p>
+            Reutilizamos baterias para almacenamiento estacionario y garantizamos
+            un ciclo responsable al final de su vida util.
+          </p>
+          <a href="#contacto" class="ghost-btn">Conocer el programa</a>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-header">
+          <h2>Historias reales</h2>
+          <p>Clientes que ya eligieron moverse con energia limpia.</p>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <p>
+              "El Urban E1 es perfecto para mi trabajo diario. La carga nocturna
+              me permite salir cada manana con bateria completa."
+            </p>
+            <span class="quote-author">Laura M. - Disenadora</span>
+          </article>
+          <article class="card">
+            <p>
+              "En ruta el E4 se siente estable y la app me indica siempre donde
+              cargar. Viajo tranquilo con mi familia."
+            </p>
+            <span class="quote-author">Diego R. - Consultor</span>
+          </article>
+          <article class="card">
+            <p>
+              "La calidad interior del Family E6 supera mis expectativas. Es
+              amplio y seguro."
+            </p>
+            <span class="quote-author">Valeria S. - Arquitecta</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact">
+        <div class="section-header">
+          <h2>Agenda tu test drive</h2>
+          <p>Completa el formulario y un asesor te contactara en 24 horas.</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Nombre
+            <input type="text" name="nombre" placeholder="Tu nombre" required />
+          </label>
+          <label>
+            Correo
+            <input
+              type="email"
+              name="correo"
+              placeholder="tu@correo.com"
+              required
+            />
+          </label>
+          <label>
+            Ciudad
+            <input type="text" name="ciudad" placeholder="Ciudad" />
+          </label>
+          <label>
+            Mensaje
+            <textarea
+              name="mensaje"
+              rows="4"
+              placeholder="Cuentanos que modelo te interesa"
+            ></textarea>
+          </label>
+          <button type="submit" class="primary-btn">Enviar solicitud</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>VoltLine</strong>
+        <p>Autos electricos con energia limpia y conectada.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#modelos">Modelos</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#carga">Carga</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <span class="footer-note">2026 VoltLine. Todos los derechos reservados.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
